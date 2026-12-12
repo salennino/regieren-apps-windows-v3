@@ -24,6 +24,11 @@ jobs:
         with:
           node-version: 22
 
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          android_sdk_version: "34"
+
       - name: Setup Java (for Gradle / Android build)
         uses: actions/setup-java@v4
         with:
